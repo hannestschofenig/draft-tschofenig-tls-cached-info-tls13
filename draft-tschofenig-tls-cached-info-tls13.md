@@ -6,8 +6,8 @@ category: std
 docname: draft-tschofenig-tls-cached-info-tls13-latest
 submissiontype: IETF
 ipr: trust200902
-area: Security
-workgroup: Transport Layer Security
+area: "Security"
+workgroup: "Transport Layer Security"
 keyword:
  - TLS
  - DTLS
