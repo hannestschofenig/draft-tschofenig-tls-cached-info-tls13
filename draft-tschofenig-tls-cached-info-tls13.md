@@ -3,7 +3,7 @@ title: "Using the Transport Layer Security (TLS) Cached Information Extension wi
 abbrev: "Cached Information for (D)TLS 1.3"
 category: std
 
-docname: draft-tschofenig-tls-cached-info-tls13-00
+docname: draft-tschofenig-tls-cached-info-tls13-latest
 submissiontype: IETF
 ipr: trust200902
 area: Security
